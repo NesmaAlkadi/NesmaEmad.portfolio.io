@@ -1,0 +1,288 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+    <title>Real Estate Sales Analysis Details</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+    <style>
+      /* === Project Details Custom Styling === */
+
+      .project-details {
+        max-width: 850px;
+        margin: 0 auto;
+        padding: 40px 20px;
+      }
+
+      .project-details h2 {
+        text-align: center;
+        color: #407a83;
+        margin-bottom: 25px;
+      }
+
+      .image.main {
+        text-align: center;
+      }
+
+      .image.main img {
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        max-width: 100%;
+        height: auto;
+      }
+
+      .details-card {
+        background: #ecebeb;
+        border-left: 6px solid #407a83;
+        border-radius: 12px;
+        padding: 20px 25px;
+        margin-bottom: 25px;
+        box-shadow: 0 2px 10px rgba(64, 122, 131, 0.1);
+        transition: all 0.3s ease;
+      }
+
+      .details-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 4px 14px rgba(64, 122, 131, 0.15);
+      }
+
+      .details-card h3 {
+        color: #407a83;
+        font-weight: 600;
+        font-size: 1.2em;
+        margin-bottom: 10px;
+      }
+
+      .details-card h3::after {
+        content: "";
+        display: block;
+        width: 40px;
+        height: 3px;
+        background-color: #407a83;
+        margin-top: 6px;
+        border-radius: 2px;
+      }
+
+      .details-card ul {
+        list-style: none;
+        padding-left: 20px;
+      }
+
+      .details-card ul li {
+        position: relative;
+        margin: 8px 0;
+      }
+
+      .details-card ul li::before {
+        content: "○";
+        color: #407a83;
+        position: absolute;
+        left: -18px;
+      }
+
+      .tools-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+      }
+
+      .tools-table th {
+        background-color: #407a83;
+        color: #fff;
+        text-align: left;
+        padding: 10px;
+      }
+
+      .tools-table td {
+        padding: 8px;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .tools-table tr:nth-child(even) {
+        background-color: #f8f8f8;
+      }
+      /* === Footer === */
+#footer {
+  background: #ecebeb;
+  border-radius: 12px;
+  padding: 30px 20px;
+  margin: 50px auto 20px;
+  text-align: center;
+  max-width: 850px;
+  box-shadow: 0 2px 10px rgba(64, 122, 131, 0.1);
+}
+
+#footer .footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+#footer h3 {
+  color: #407a83;
+  margin-bottom: 10px;
+}
+
+#footer a {
+  color: #407a83;
+  text-decoration: none;
+}
+
+#footer .icons.alt {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+
+
+
+    </style>
+  </head>
+
+  <body class="is-preload">
+    <div id="wrapper" class="fade-in">
+
+      <header id="header">
+        <a href="index.html" class="logo">Portfolio</a>
+      </header>
+
+      <nav id="nav">
+        <ul class="links">
+          <li><a href="index.html">Home</a></li>
+          <li class="active"><a href="#">Real Estate Analysis</a></li>
+        </ul>
+      </nav>
+
+      <div id="main">
+        <section class="post">
+          <header class="major">
+            <h2>Real Estate Analysis Details</h2>
+          </header>
+
+          <div class="image main spaced-images">
+            <img src="images/Market overview.png" alt="Real Estate Dashboard" />
+            <img src="images/Location & structure.png" alt="Real Estate Dashboard" />
+            <img src="images/Space & Layout.png" alt="Real Estate Dashboard" />
+        </div>
+
+
+          <div class="project-details">
+
+            <div class="details-card">
+              <h3>Objective</h3>
+              <p>
+                This project analyzes residential real estate sales data to identify key price drivers,
+                property features impact, and market trends. The goal was to transform raw housing data
+                into actionable insights to support pricing, investment, and market decisions.
+              </p>
+            </div>
+
+            <div class="details-card">
+              <h3>Process</h3>
+
+              <h4 style="color:#407a83; margin-top:15px;">🧹 Data Cleaning & Preparation (Python)</h4>
+              <ul>
+                <li>Performed exploratory data analysis to assess missing values and outliers</li>
+                <li>Dropped columns with more than 20% missing data</li>
+                <li>Filled missing categorical values using mode or “None”</li>
+                <li>Filled numerical missing values using median to reduce outlier impact</li>
+                <li>Standardized and renamed columns to business-friendly names</li>
+              </ul>
+
+              <h4 style="color:#407a83; margin-top:15px;">📊 Outlier Treatment</h4>
+              <ul>
+                <li>Detected outliers using the IQR method</li>
+                <li>Applied capping instead of row deletion</li>
+                <li>Preserved high-value property records</li>
+              </ul>
+
+              <h4 style="color:#407a83; margin-top:15px;">🧩 Data Modeling & Visualization</h4>
+              <ul>
+                <li>Built a clean data model in Power BI</li>
+                <li>Created DAX measures for KPIs and percentages</li>
+                <li>Designed interactive dashboards for storytelling</li>
+              </ul>
+            </div>
+
+            <div class="details-card">
+              <h3>Tools & Technologies</h3>
+              <table class="tools-table">
+                <tr>
+                  <th>Tool</th>
+                  <th>Purpose</th>
+                </tr>
+                <tr>
+                  <td>Python (Pandas, NumPy)</td>
+                  <td>Data cleaning, preprocessing & feature handling</td>
+                </tr>
+                <tr>
+                  <td>Power BI</td>
+                  <td>DAX & dashboards</td>
+                </tr>
+              </table>
+            </div>
+
+            <div class="details-card">
+              <h3>Key Insights</h3>
+
+              <h4 style="color:#407a83;">🏘 Market Overview</h4>
+              <ul>
+                <li>Newer and remodeled homes achieve higher sale prices</li>
+                <li>Build quality strongly correlates with price growth</li>
+              </ul>
+
+              <h4 style="color:#407a83;">📍 Location & Structure</h4>
+              <ul>
+                <li>Neighborhoods (NoRidge, NridgHt) command the highest prices</li>
+                <li>Single-family homes outperform condos and duplexes</li>
+              </ul>
+
+              <h4 style="color:#407a83;">📐 Space & Layout</h4>
+              <ul>
+                <li>Living area is a stronger price driver than bedroom count</li>
+                <li>Full bathrooms add significantly more value than half baths</li>
+                <li>Very large homes show diminishing price returns</li>
+              </ul>
+            </div>
+
+            <div class="back-btn" style="text-align:center; margin-top:40px;">
+              <a href="index.html" class="button">← Back to Projects</a>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="footer">
+          <div class="footer-content">
+            <div class="footer-section">
+              <h3>Contact</h3>
+              <p><a href="mailto:nesmaemad309@gmail.com">nesmaemad309@gmail.com</a></p>
+					</div>
+
+            <div class="footer-section">
+              <ul class="icons alt">
+                <li><a href="https://www.linkedin.com/in/nesma-emad-bb3437221/" title="LinkedIn" class="icon brands fa-linkedin"></a></li>
+                <li><a href="https://github.com/NesmaAlkadi" title="GitHub" class="icon brands fa-github"></a></li>
+              </ul>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

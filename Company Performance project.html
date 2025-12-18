@@ -1,0 +1,310 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+    <title>Company Performance Analysis Details</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+    <style>
+      /* === Project Details Custom Styling === */
+
+      .project-details {
+        max-width: 850px;
+        margin: 0 auto;
+        padding: 40px 20px;
+      }
+
+      .project-details h2 {
+        text-align: center;
+        color: #407a83;
+        margin-bottom: 25px;
+      }
+
+      .image.main {
+        text-align: center;
+      }
+
+      .image.main img {
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        max-width: 100%;
+        height: auto;
+      }
+
+      /* === Detail Cards === */
+      .details-card {
+        background: #ecebeb;
+        border-left: 6px solid #407a83;
+        border-radius: 12px;
+        padding: 20px 25px;
+        margin-bottom: 25px;
+        box-shadow: 0 2px 10px rgba(64, 122, 131, 0.1);
+        transition: all 0.3s ease;
+      }
+
+      .details-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 4px 14px rgba(64, 122, 131, 0.15);
+      }
+
+      .details-card h3 {
+        color: #407a83;
+        font-weight: 600;
+        font-size: 1.2em;
+        margin-bottom: 10px;
+      }
+
+      .details-card h3::after {
+        content: "";
+        display: block;
+        width: 40px;
+        height: 3px;
+        background-color: #407a83;
+        margin-top: 6px;
+        border-radius: 2px;
+      }
+
+      .details-card ul {
+        list-style: none;
+        padding-left: 20px;
+      }
+
+      .details-card ul li {
+        position: relative;
+        margin: 8px 0;
+      }
+
+      .details-card ul li::before {
+        content: "○";
+        color: #407a83;
+        position: absolute;
+        left: -18px;
+        top: 0;
+      }
+
+      /* === Tools Table === */
+      .tools-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+      }
+
+      .tools-table th {
+        background-color: #407a83;
+        color: #fff;
+        text-align: left;
+        padding: 10px;
+      }
+
+      .tools-table td {
+        padding: 8px;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .tools-table tr:nth-child(even) {
+        background-color: #f8f8f8;
+      }
+
+      /* === Footer === */
+      #footer {
+        background: #ecebeb;
+        border-radius: 12px;
+        padding: 30px 20px;
+        margin: 50px auto 20px;
+        text-align: center;
+        max-width: 850px;
+        box-shadow: 0 2px 10px rgba(64, 122, 131, 0.1);
+      }
+
+      #footer .footer-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+      }
+
+      #footer h3 {
+        color: #407a83;
+        margin-bottom: 10px;
+      }
+
+      #footer a {
+        color: #407a83;
+        text-decoration: none;
+      }
+
+      #footer a:hover {
+        text-decoration: underline;
+      }
+
+      #footer .icons.alt {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+
+  <body class="is-preload">
+    <div id="wrapper" class="fade-in">
+      <!-- Header -->
+      <header id="header">
+        <a href="index.html" class="logo">Portfolio</a>
+      </header>
+
+      <!-- Nav -->
+      <nav id="nav">
+        <ul class="links">
+          <li><a href="index.html">Home</a></li>
+          <li class="active"><a href="#">Company Performance Details</a></li>
+        </ul>
+      </nav>
+
+      <!-- Main -->
+      <div id="main">
+        <section class="post">
+          <header class="major">
+            <h2>Company Performance Analysis Details</h2>
+          </header>
+
+          <div class="image main">
+            <img src="images/Company Performance Dashboard.png" alt="Company Performance Dashboard" />
+          </div>
+
+          <div class="project-details">
+            <div class="details-card">
+              <h3>Objective</h3>
+              <p>
+                This project provides a detailed view of how the company performs across people, products, and regions.
+                It uses Excel tools to uncover which employees, clients, and areas drive the most value — and where attention is needed to sustain growth.
+              </p>
+            </div>
+
+            <div class="details-card">
+              <h3>Process</h3>
+
+              <h4 style="color: #407a83; margin-top: 15px;">🧹 Data Cleaning</h4>
+              <ul>
+                <li>Standardized regions, employee names, and product categories</li>
+                <li>Removed missing and duplicate entries</li>
+                <li>Used Power Query for transformation and loading</li>
+              </ul>
+
+              <h4 style="color: #407a83; margin-top: 15px;">🧩 Data Modeling</h4>
+              <ul>
+                <li>Built relationships using Power Pivot</li>
+                <li>Created DAX calculations for profit, tax, and KPIs</li>
+              </ul>
+
+              <h4 style="color: #407a83; margin-top: 15px;">📈 Visualization</h4>
+              <ul>
+                <li>Developed interactive PivotTables and Charts</li>
+                <li>Added Slicers for filtering by year, region, and employee</li>
+                <li>Designed a dashboard summarizing company performance</li>
+              </ul>
+            </div>
+
+            <div class="details-card">
+              <h3>Tools & Features</h3>
+              <table class="tools-table">
+                <tr>
+                  <th>Tool</th>
+                  <th>Purpose</th>
+                </tr>
+                <tr>
+                  <td>Excel Power Query</td>
+                  <td>Data cleaning & transformation</td>
+                </tr>
+                <tr>
+                  <td>Power Pivot</td>
+                  <td>Data modeling & DAX measures</td>
+                </tr>
+                <tr>
+                  <td>PivotTables & Charts</td>
+                  <td>Data exploration & analysis</td>
+                </tr>
+                <tr>
+                  <td>Slicers & KPIs</td>
+                  <td>Dashboard interactivity</td>
+                </tr>
+              </table>
+            </div>
+
+            <div class="details-card">
+              <h3>Key Insights</h3>
+
+              <h4 style="color: #407a83;">💵 Overall Performance</h4>
+              <ul>
+                <li>Total Sales: 23M (with tax) | 20M (without tax)</li>
+                <li>Gross Profit: 10M — strong profit margin</li>
+                <li>Sales per Employee: 231K</li>
+              </ul>
+
+              <h4 style="color: #407a83;">👩‍💼 Employees</h4>
+              <ul>
+                <li>Top Performer: Sophia Hinton (2.55M in Sales)</li>
+                <li>Top 3 employees generate a large portion of total revenue</li>
+              </ul>
+
+              <h4 style="color: #407a83;">👥 Customers / Buying Groups</h4>
+              <ul>
+                <li>Tailspin Toys: 61% of total sales</li>
+                <li>Wingtip Toys: 39% of total sales</li>
+              </ul>
+
+              <h4 style="color: #407a83;">🌍 Regions & Profit</h4>
+              <ul>
+                <li>Highest Profit: California (4.4M)</li>
+                <li>Lowest Profit: Hawaii (162K)</li>
+              </ul>
+
+              <h4 style="color: #407a83;">📈 Sales Trends</h4>
+              <ul>
+                <li>Peaks: Q1 2014 & Q1 2015</li>
+                <li>Decline: 2016 — requires investigation</li>
+              </ul>
+
+              <h4 style="color: #407a83;">📦 Products</h4>
+              <ul>
+                <li>Top Product: Air Cushion Machine (Blue) — 1.37M in Sales</li>
+              </ul>
+            </div>
+
+            <div class="back-btn" style="text-align:center; margin-top:40px;">
+              <a href="index.html" class="button">← Back to Projects</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="footer">
+          <div class="footer-content">
+            <div class="footer-section">
+              <h3>Contact</h3>
+              <p><a href="mailto:nesmaemad309@gmail.com">nesmaemad309@gmail.com</a></p>
+					</div>
+
+            <div class="footer-section">
+              <ul class="icons alt">
+                <li><a href="https://www.linkedin.com/in/nesma-emad-bb3437221/" title="LinkedIn" class="icon brands fa-linkedin"></a></li>
+                <li><a href="https://github.com/NesmaAlkadi" title="GitHub" class="icon brands fa-github"></a></li>
+              </ul>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

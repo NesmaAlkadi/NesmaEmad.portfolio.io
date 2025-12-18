@@ -1,0 +1,329 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+    <title>Candy Sales Analysis Details</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+    <style>
+      /* === Project Details Custom Styling === */
+
+      .project-details {
+        max-width: 850px;
+        margin: 0 auto;
+        padding: 40px 20px;
+      }
+
+      .project-details h2 {
+        text-align: center;
+        color: #407a83;
+        margin-bottom: 25px;
+      }
+
+      .image.main {
+        text-align: center;
+      }
+
+      .image.main img {
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        max-width: 100%;
+        height: auto;
+      }
+
+      /* === Detail Cards === */
+      .details-card {
+        background: #ecebeb;
+        border-left: 6px solid #407a83;
+        border-radius: 12px;
+        padding: 20px 25px;
+        margin-bottom: 25px;
+        box-shadow: 0 2px 10px rgba(64, 122, 131, 0.1);
+        transition: all 0.3s ease;
+      }
+
+      .details-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 4px 14px rgba(64, 122, 131, 0.15);
+      }
+
+      .details-card h3 {
+        color: #407a83;
+        font-weight: 600;
+        font-size: 1.2em;
+        margin-bottom: 10px;
+      }
+
+      .details-card h3::after {
+        content: "";
+        display: block;
+        width: 40px;
+        height: 3px;
+        background-color: #407a83;
+        margin-top: 6px;
+        border-radius: 2px;
+      }
+
+      .details-card p,
+      .details-card ul {
+        margin: 0;
+        font-size: 1em;
+        color: #444;
+        line-height: 1.7;
+      }
+
+      .details-card ul {
+        list-style: none;
+        padding-left: 20px;
+      }
+
+      .details-card ul li {
+        position: relative;
+        margin: 8px 0;
+      }
+
+      .details-card ul li::before {
+        content: "○";
+        color: #407a83;
+        position: absolute;
+        left: -18px;
+        top: 0;
+      }
+
+      .details-card b {
+        color: #333;
+      }
+
+      /* === Tools Table === */
+      .tools-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+      }
+
+      .tools-table th, .tools-table td {
+        border: 1px solid #d4d4d4;
+        padding: 10px 12px;
+        text-align: left;
+      }
+
+      .tools-table th {
+        background-color: #407a83;
+        color: white;
+      }
+
+      .tools-table td {
+        background-color: #f9f9f9;
+      }
+
+      /* === Centered Footer inside main === */
+      #footer {
+        background: #ecebeb;
+        border-radius: 12px;
+        padding: 30px 20px;
+        margin: 50px auto 20px;
+        text-align: center;
+        max-width: 850px;
+        box-shadow: 0 2px 10px rgba(64, 122, 131, 0.1);
+      }
+
+      #footer .footer-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+      }
+
+      #footer h3 {
+        color: #407a83;
+        margin-bottom: 10px;
+      }
+
+      #footer a {
+        color: #407a83;
+        text-decoration: none;
+      }
+
+      #footer a:hover {
+        text-decoration: underline;
+      }
+
+      #footer .icons.alt {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+
+  <body class="is-preload">
+    <!-- Wrapper -->
+    <div id="wrapper" class="fade-in">
+      <!-- Header -->
+      <header id="header">
+        <a href="index.html" class="logo">Portfolio</a>
+      </header>
+
+      <!-- Nav -->
+      <nav id="nav">
+        <ul class="links">
+          <li><a href="index.html">Home</a></li>
+          <li class="active"><a href="#">Candy Sales Details</a></li>
+        </ul>
+        <ul class="icons">
+          <li><a href="#" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+          <li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+        </ul>
+      </nav>
+
+      <!-- Main -->
+      <div id="main">
+        <section class="post">
+          <header class="major">
+            <h2>Candy Sales Analysis Details</h2>
+          </header>
+
+          <div class="image main">
+            <img src="images/Candy Dashboard.png" alt="Candy Sales Dashboard" />
+          </div>
+
+          <div class="project-details">
+            <div class="details-card">
+              <h3>Objective</h3>
+              <p>
+                This project demonstrates how Excel’s advanced features can turn raw data into clear, actionable insights.
+                The analysis explores sales distribution, profitability, and efficiency to support data-driven decision-making.
+              </p>
+            </div>
+
+            <!-- === Process Section === -->
+          <div class="details-card">
+          <h3>Process</h3>
+
+          <h4 style="color: #407a83; margin-top: 15px;">🧹 Data Cleaning</h4>
+          <ul>
+            <li>Removed duplicates & inconsistencies</li>
+            <li>Standardized formats (dates, regions, categories)</li>
+            <li>Loaded and transformed data with Power Query</li>
+          </ul>
+
+          <h4 style="color: #407a83; margin-top: 15px;">🧩 Data Modeling</h4>
+          <ul>
+            <li>Created data relationships in Power Pivot</li>
+            <li>Defined DAX calculations for profit, cost, and KPIs</li>
+          </ul>
+
+          <h4 style="color: #407a83; margin-top: 15px;">📈 Visualization</h4>
+          <ul>
+            <li>Built interactive PivotTables & Charts</li>
+            <li>Added Slicers for dynamic filtering</li>
+            <li>Designed a clean dashboard for clear storytelling</li>
+          </ul>
+        </div>
+
+          <!-- === Tools & Features Section === -->
+          <div class="details-card">
+          <h3>Tools & Features</h3>
+          <table class="tools-table" style="width: 100%; border-collapse: collapse; margin-top: 10px;">
+            <tr style="background-color: #407a83; color: #fff;">
+              <th style="padding: 10px; text-align: left;">Tool</th>
+              <th style="padding: 10px; text-align: left;">Purpose</th>
+            </tr>
+            <tr>
+              <td style="padding: 8px;">Excel Power Query</td>
+              <td style="padding: 8px;">Data extraction & cleaning</td>
+            </tr>
+            <tr style="background-color: #f8f8f8;">
+              <td style="padding: 8px;">Power Pivot</td>
+              <td style="padding: 8px;">Data modeling & DAX calculations</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px;">PivotTables & Charts</td>
+              <td style="padding: 8px;">Data exploration & visuals</td>
+            </tr>
+            <tr style="background-color: #f8f8f8;">
+              <td style="padding: 8px;">Slicers & KPIs</td>
+              <td style="padding: 8px;">Interactive dashboard elements</td>
+            </tr>
+          </table>
+        </div>
+
+
+            <div class="details-card">
+              <h3>Key Metrics</h3>
+              <ul>
+                <li><b>Total Customers:</b> 5K</li>
+                <li><b>Total Orders:</b> 8.5K</li>
+                <li><b>Total Sales:</b> 141K</li>
+                <li><b>Total Gross Profit:</b> 93K</li>
+                <li><b>Total Products:</b> 15</li>
+                <li><b>Total Units Sold:</b> 38K</li>
+                <li><b>Average Days To Ship:</b> 2,004 Days</li>
+              </ul>
+            </div>
+
+            <div class="details-card">
+              <h3>Insights</h3>
+
+              <div class="insight-group">
+                <p>📊 <b>Overall Performance:</b></p>
+                <ul>
+                  <li>Total Sales: 141K</li>
+                  <li>Gross Profit: 93K</li>
+                  <li>Orders: 8.5K from 5K Customers</li>
+                </ul>
+              </div>
+
+              <div class="insight-group">
+                <p>📦 <b>Orders & Shipping:</b></p>
+                <ul>
+                  <li>Most orders shipped via Standard Class.</li>
+                </ul>
+              </div>
+
+              <div class="insight-group">
+                <p>🌍 <b>Regions & Products:</b></p>
+                <ul>
+                  <li>Pacific Region leads with 46K Sales.</li>
+                  <li>Top Product: Wonka Bar - Triple Dazzle Caramel Chocolate.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="back-btn" style="text-align:center; margin-top:40px;">
+              <a href="index.html" class="button">← Back to Projects</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer (inside main) -->
+        <footer id="footer">
+          <div class="footer-content">
+            <div class="footer-section">
+              <h3>Contact</h3>
+              <p><a href="mailto:nesmaemad309@gmail.com">nesmaemad309@gmail.com</a></p>
+					</div>
+            <div class="footer-section">
+              <ul class="icons alt">
+                <li><a href="https://www.linkedin.com/in/nesma-emad-bb3437221/" title="LinkedIn" class="icon brands fa-linkedin"></a></li>
+                <li><a href="https://github.com/NesmaAlkadi" title="GitHub" class="icon brands fa-github"></a></li>
+              </ul>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
